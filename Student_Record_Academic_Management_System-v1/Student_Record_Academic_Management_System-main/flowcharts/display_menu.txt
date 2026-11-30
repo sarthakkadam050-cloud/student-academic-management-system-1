@@ -1,0 +1,35 @@
+[START]
+   |
+   v
+Display Menu
+   |
+   v
+Input Choice
+   |
+   v
+< Choice = 1? >
+ Yes → Add Student
+ No
+   |
+   v
+< Choice = 2? >
+ Yes → Display Records
+ No
+   |
+   v
+< Choice = 3? >
+ Yes → Search Student
+ No
+   |
+   v
+< Choice = 4? >
+ Yes → Average and Grade
+ No
+   |
+   v
+< Choice = 5? >
+ Yes → Exit
+ No → Display Invalid Choice
+          |
+          v
+      Display Menu Again

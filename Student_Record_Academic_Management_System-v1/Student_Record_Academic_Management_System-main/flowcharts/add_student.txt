@@ -1,0 +1,40 @@
+[START]
+   |
+   v
+Input Roll Number
+   |
+   v
+< Roll Number Exists? >
+   | Yes
+   v
+Display Error
+   |
+ [END]
+
+No
+ |
+ v
+Input Student Information
+   |
+   v
+Input Subject Marks
+   |
+   v
+Input Attendance
+   |
+   v
+Calculate Average
+   |
+   v
+Calculate Grade
+   |
+   v
+Create Student Record
+   |
+   v
+Add Record
+   |
+   v
+Display Success Message
+   |
+ [END]

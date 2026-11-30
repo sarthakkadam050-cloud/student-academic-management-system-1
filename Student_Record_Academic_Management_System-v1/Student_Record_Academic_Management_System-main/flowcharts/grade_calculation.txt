@@ -1,0 +1,37 @@
+[START]
+   |
+   v
+Input Average Marks
+   |
+   v
+< Average >= 90? >
+  /          \
+Yes           No
+ |             |
+A+       < Average >= 80? >
+             /       \
+           Yes        No
+            |          |
+            A    < Average >= 70? >
+                     /       \
+                   Yes        No
+                    |          |
+                    B    < Average >= 60? >
+                              /       \
+                            Yes        No
+                             |          |
+                             C    < Average >= 50? >
+                                       /       \
+                                     Yes        No
+                                      |          |
+                                      D    < Average >= 40? >
+                                                /       \
+                                              Yes        No
+                                               |          |
+                                               E          F
+                                                \        /
+                                                   |
+                                                   v
+                                             Display Grade
+                                                   |
+                                                 [END]

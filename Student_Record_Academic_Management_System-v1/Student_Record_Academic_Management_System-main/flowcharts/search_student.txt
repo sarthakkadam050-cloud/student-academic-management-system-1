@@ -1,0 +1,19 @@
+[START]
+   |
+   v
+Input Roll Number / Student Name
+   |
+   v
+Search Student Records
+   |
+   v
+< Student Found? >
+   /        \
+ No          Yes
+ |            |
+ v            v
+Display      Display
+"No Match"   Student Details
+ |            |
+ v            v
+[END]       [END]
